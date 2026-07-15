@@ -21,7 +21,7 @@ npx --yes serve .
 
 1. Repo **Settings → Pages**
 2. Source: **Deploy from branch** → `main` → `/` (root)
-3. Site URL: `https://highteam.github.io/rts-game-web/` (or custom domain later)
+3. Site URL: `https://highteam.github.io/rts-game-web/` (live after first Pages build)
 
 ## Releases
 
