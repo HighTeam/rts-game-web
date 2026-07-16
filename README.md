@@ -1,6 +1,6 @@
-# Avatar RTS — Website
+# Age of Affinities — Website
 
-Static website for the Avatar RTS game. Hosted via GitHub Pages.
+Static website for Age of Affinities. Hosted via GitHub Pages.
 
 ## Repos (HighTeam org)
 
