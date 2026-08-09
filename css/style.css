@@ -8,7 +8,13 @@ body {
   font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
   line-height: 1.6;
   color: #e8e4dc;
-  background: #1a1814;
+  background-color: #1a1814;
+  background-image: linear-gradient(rgba(26, 24, 20, 0.55), rgba(26, 24, 20, 0.72)),
+    url("../images/hero-background.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
   min-height: 100vh;
 }
 
